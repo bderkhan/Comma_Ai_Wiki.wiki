@@ -71,6 +71,10 @@ https://github.com/sshane/openpilot
 https://github.com/dragonpilot-community/dragonpilot
 
 <br>
+Go to any forks github, then you can search for specific branches:
+[How branch finding looks on GitHub](https://preview.redd.it/cw90lsl4tir91.png?width=961&format=png&auto=webp&s=4619d8f2fb77d19de702c6de607dd59adbd87c16)
+
+<br>
 
 ## Create your own URL for forks and Branches
 
@@ -95,8 +99,6 @@ https://github.com/dragonpilot-community/dragonpilot/tree/release2_e2e
 https://smiskol.com/fork/dp/release2_e2e
 <br>
 
-
-[How branch finding looks on GitHub](https://preview.redd.it/cw90lsl4tir91.png?width=961&format=png&auto=webp&s=4619d8f2fb77d19de702c6de607dd59adbd87c16)
 
 To install a fork, you just need to type the installer URL + Fork Name:
 
