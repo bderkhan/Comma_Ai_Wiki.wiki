@@ -83,19 +83,22 @@ You will take the last part of the Github URL and add it to the installer URL:
 
 To install a fork, you just need to type the installer URL + Fork Name:
 
-https://smiskol.com/fork/{insert fork name}
+`https://smiskol.com/fork/{insert fork name}`
+
 To install the fork and branch, you will need to type the installer URL + Fork Name + Branch name:
 
-https://smiskol.com/fork/{insert fork name}/{insert branch name}
-More Examples:
+`https://smiskol.com/fork/{insert fork name}/{insert branch name}`
 
-Custom Fork only:
+<br><br>
+### More Examples:
+
+### Custom Fork only:
 
 Shane's fork: https://smiskol.com/fork/sshane
 
 Dragon Pilot: https://smiskol.com/fork/dp
 
-Custom fork + Branch:
+### Custom fork + Branch:
 
 Shane's Fork: https://smiskol.com/fork/sshane/SA-master-e2e-long
 
