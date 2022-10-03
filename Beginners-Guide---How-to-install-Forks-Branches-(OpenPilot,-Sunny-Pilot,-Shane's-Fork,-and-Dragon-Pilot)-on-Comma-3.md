@@ -73,7 +73,7 @@ https://github.com/dragonpilot-community/dragonpilot
 <br>
 Go to any forks github, then you can search for specific branches: <br> 
 
-<img src="https://preview.redd.it/cw90lsl4tir91.png?width=961&format=png&auto=webp&s=4619d8f2fb77d19de702c6de607dd59adbd87c16" alt="drawing" width="200"/>
+<img src="https://preview.redd.it/cw90lsl4tir91.png?width=961&format=png&auto=webp&s=4619d8f2fb77d19de702c6de607dd59adbd87c16" alt="drawing" class = "center" width="300"/>
 
 <br>
 
