@@ -1,6 +1,6 @@
 # How to uninstall fork/software on Comma 3:
 
-**MAKE SURE YOUR ENGINE IS OFF **(Otherwise Uninstall button will be grayed out) <br><br>
+**MAKE SURE YOUR ENGINE IS OFF ** (Otherwise Uninstall button will be grayed out) <br><br>
 
 * Click on the settings icon (the gear in the top left of the homescreen)
 * Click "Developer"/"Software" 
