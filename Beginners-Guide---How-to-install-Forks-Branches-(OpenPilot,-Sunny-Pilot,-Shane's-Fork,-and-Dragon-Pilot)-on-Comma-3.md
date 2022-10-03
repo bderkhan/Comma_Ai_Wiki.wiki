@@ -17,7 +17,7 @@ Here are some of the fork options you can choose, these are the only ones I have
 
 (Type these URLs into the comma 3 “Custom Software” part) <br><br>
 
-# Stock/Stable options:
+# Stock/Stable Forks:
 ### Stock OpenPilot: [openpilot.comma.ai](https://openpilot.comma.ai/)
 
 ### Stable SunnyPilot (Sunny Haibin):
@@ -34,7 +34,7 @@ Here are some of the fork options you can choose, these are the only ones I have
 
 
 <br><br>
-# Not stock/Test/E2E Long:
+# Not stock/Test/E2E Long Forks:
 ### OpenPilot E2E Long: https://installer.comma.ai/commaai/master-ci
 
 ### SunnyPilot E2E Long: https://smiskol.com/fork/sunnyhaibin/test-c3
