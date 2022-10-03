@@ -42,25 +42,24 @@ Here are some of the fork options you can choose, these are the only ones I have
 ### Shane's Fork E2E: Actually can't find the install URL for this one, so I have not tested it. I think it is: https://smiskol.com/fork/sshane/SA-master-e2e-long
 
 ### DragonPilot E2E: https://smiskol.com/fork/dp/release2_e2e
-
+<br><br>
 These forks and features will vary heavily on what car you have. I have a 2021 Toyota Highlander, so E2E is supported. You may or may not have full functionality on your car. You can check [The Official Coma Supported Vehicle Page](https://comma.ai/vehicles) for an idea of what Comma 3 can do for your car.
+<br><br>
 
-
-
-How to find forks and branches yourself:
+# How to find forks and branches yourself:<br>
 I have listed above URLs for different forks (Sunny, Shan's, Dragon), and URLs for different branches (E2E Long) for the different forks. If you find yourself needing to get different branches or forks, you can use this part below to get the installation URL for whatever branch or fork you need.
+<br>
+## GitHubs:
 
-GitHubs:
+### OpenPilot: https://github.com/commaai/openpilot
 
-OpenPilot: https://github.com/commaai/openpilot
+### SunnyPilot: https://github.com/sunnyhaibin/sunnypilot
 
-SunnyPilot: https://github.com/sunnyhaibin/sunnypilot
+### Shanes Fork: https://github.com/sshane/openpilot
 
-Shanes Fork: https://github.com/sshane/openpilot
+### DragonPilot: https://github.com/dragonpilot-community/dragonpilot
 
-DragonPilot: https://github.com/dragonpilot-community/dragonpilot
-
-
+<br>
 
 All you have to do is go on the GitHub repository for any of the software (OP, Shanes, Sunny, DP)
 
@@ -68,16 +67,16 @@ and find the branches:
 
 You will take the last part of the Github URL and add it to the installer URL:
 
+<br>
 
+### Github URL (OP Master-ci): https://github.com/commaai/openpilot/tree/master-ci
 
-Github URL (OP Master-ci): https://github.com/commaai/openpilot/tree/master-ci
+### Instal URL (OP Master-ci): https://installer.comma.ai/commaai/master-ci
 
-Instal URL (OP Master-ci): https://installer.comma.ai/commaai/master-ci
+### Github URL (DP E2E): https://github.com/dragonpilot-community/dragonpilot/tree/release2_e2e
 
-Github URL (DP E2E): https://github.com/dragonpilot-community/dragonpilot/tree/release2_e2e
-
-Install URL (DP E2E): https://smiskol.com/fork/dp/release2_e2e
-
+### Install URL (DP E2E): https://smiskol.com/fork/dp/release2_e2e
+<br>
 
 
 [How branch finding looks on GitHub](https://preview.redd.it/cw90lsl4tir91.png?width=961&format=png&auto=webp&s=4619d8f2fb77d19de702c6de607dd59adbd87c16)
@@ -108,185 +107,9 @@ Dragon Pilot E2E: https://smiskol.com/fork/dp/release2_e2e
 
 This is Dragon Pilots 'E2E' fork, their latest stable fork (That doesn't include E2E is going to be a higher release number. Keep that in mind.)
 
-
+<br><br>
 
 Thanks for reading, if I have made any mistakes please kindly let me know. Thanks!
-
-
-
-My Reviews on some of the Forks/Branches:
-I drive a 2021 Toyota Highlander, here is my review for everything so far (I have put around 200 Miles on the Comma 3 so far while testing out all the branches). I don't have the best experience with everything, I am a complete newbie, but I am learning.
-
-Stock OpenPilot VS TSS 2.5+
-(Toyota Safety Sense 2.5+) (I think that's what's in the 2021 Highlander)
-
-Pros of Stock OP:
-
-Compared to Toyota TSS2.5+ ( I think that's what's in the Highlander), Stock OpenPilot on the Comma 3 is just insanely better in every single way. Their is no swaying back and fourth in the lanes, especially on the highway. Stock OP does very well in the city, it doesn't lose the lanes every time you cross an intersection like TSS 2.5+ does. OP just goes and goes, sometimes it will enter weird lanes when the lanes split, but otherwise it's very solid.
-
-Cons of Stock OP:
-
-The following distance on the highway is way too long for me, it drives too far back and people get mad. (This issue can be fixed with other forks as I will explain later on in the post).
-
-
-
-Stable Shanes Fork:
-This, along with Sunny Pilot are my favorite stable branches (My absolute favorite branch is E2E Long Sunny Pilot).
-
-With Shanes fork, you can control following distance and it is amazing. It's also very smooth even at fasts speeds on the highway and on the curves of the highway (Which TSS 2.5+ has problems with). There are other features, but I won't get into those until I have some more time with them. This is a solid choice for daily driving.
-
-
-
-Stable Sunny Pilot:
-Sunny Pilot is also really good, very comparable to Shanes fork, it also is insanely smooth and very good on the highway. I literally don't touch the wheel for hours on end.
-
-
-
-My favorite branches E2E Long:
-Test/E2E long branches, they are insanely cool.
-
-DISCLAIMER: DO NOT THINK THIS WILL WORK PERFECTLY OR GOOD AT ALL. KEEP AND MAINTAIN CONTROL ABILITY AT ALL TIMES.
-
-These have actually blown my friends and my minds. This will handle curves, stop lights/traffic lights, and stop signs.
-
-OpenPilot E2E: I haven't had too much time with this one, but I didn't like it too much. It was too slow on regular drives, but it did stop at stop signs and lights.
-
-Sunny E2E: This one is the best, you can toggle ACC Long and E2E Long. I love this because on the highway I use ACC Long, this is fast and handles curves nicely. I use E2E Long when I am on a strip of road with a lot of lights and stop signs. I also used this in the mountains and it slowed down and took sharp curves very nicely. You can also control the following distance with your cars steering wheel button (Same as stock sunny and shanes fork)
-
-This is the branch I will be using probably for a long time now. I will keep testing the other branches to make better reviews and YouTube Videos (I don't have any out right now).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<br><br>
 
 
