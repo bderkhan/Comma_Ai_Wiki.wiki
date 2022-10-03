@@ -18,7 +18,8 @@ Here are some of the fork options you can choose, these are the only ones I have
 (Type these URLs into the comma 3 “Custom Software” part) <br><br>
 
 # Stock/Stable Forks:
-### Stock OpenPilot: [openpilot.comma.ai](https://openpilot.comma.ai/)
+### Stock OpenPilot: 
+[openpilot.comma.ai](https://openpilot.comma.ai/)
 
 ### Stable SunnyPilot (Sunny Haibin):
 
@@ -28,20 +29,26 @@ Here are some of the fork options you can choose, these are the only ones I have
 
 &nbsp;&nbsp; There is a nice little explanation in the middle of their GitHub on how to format the URL for the latest branch.
 
-### Stable Shane's Fork: https://smiskol.com/fork/sshane
+### Stable Shane's Fork: 
+https://smiskol.com/fork/sshane
 
-### Stable DragonPilot: https://smiskol.com/fork/dp
+### Stable DragonPilot: 
+https://smiskol.com/fork/dp
 
 
 <br><br>
 # Not stock/Test/E2E Long Forks:
-### OpenPilot E2E Long: https://installer.comma.ai/commaai/master-ci
+### OpenPilot E2E Long: 
+https://installer.comma.ai/commaai/master-ci
 
-### SunnyPilot E2E Long: https://smiskol.com/fork/sunnyhaibin/test-c3
+### SunnyPilot E2E Long: 
+https://smiskol.com/fork/sunnyhaibin/test-c3
 
-### Shane's Fork E2E: Actually can't find the install URL for this one, so I have not tested it. I think it is: https://smiskol.com/fork/sshane/SA-master-e2e-long
+### Shane's Fork E2E: 
+Actually can't find the install URL for this one, so I have not tested it. I think it is: https://smiskol.com/fork/sshane/SA-master-e2e-long
 
-### DragonPilot E2E: https://smiskol.com/fork/dp/release2_e2e
+### DragonPilot E2E: 
+https://smiskol.com/fork/dp/release2_e2e
 <br><br>
 These forks and features will vary heavily on what car you have. I have a 2021 Toyota Highlander, so E2E is supported. You may or may not have full functionality on your car. You can check [The Official Coma Supported Vehicle Page](https://comma.ai/vehicles) for an idea of what Comma 3 can do for your car.
 <br><br>
@@ -51,13 +58,17 @@ I have listed above URLs for different forks (Sunny, Shan's, Dragon), and URLs f
 <br>
 ## GitHubs:
 
-### OpenPilot: https://github.com/commaai/openpilot
+### OpenPilot Github: 
+https://github.com/commaai/openpilot
 
-### SunnyPilot: https://github.com/sunnyhaibin/sunnypilot
+### SunnyPilot Github: 
+https://github.com/sunnyhaibin/sunnypilot
 
-### Shanes Fork: https://github.com/sshane/openpilot
+### Shanes Fork Github: 
+https://github.com/sshane/openpilot
 
-### DragonPilot: https://github.com/dragonpilot-community/dragonpilot
+### DragonPilot Github:
+https://github.com/dragonpilot-community/dragonpilot
 
 <br>
 
@@ -69,13 +80,17 @@ You will take the last part of the Github URL and add it to the installer URL:
 
 <br>
 
-### Github URL (OP Master-ci): https://github.com/commaai/openpilot/tree/master-ci
+### Github URL (OP Master-ci): 
+https://github.com/commaai/openpilot/tree/master-ci
 
-### Instal URL (OP Master-ci): https://installer.comma.ai/commaai/master-ci
+### Instal URL (OP Master-ci): 
+https://installer.comma.ai/commaai/master-ci
 
-### Github URL (DP E2E): https://github.com/dragonpilot-community/dragonpilot/tree/release2_e2e
+### Github URL (DP E2E): 
+https://github.com/dragonpilot-community/dragonpilot/tree/release2_e2e
 
-### Install URL (DP E2E): https://smiskol.com/fork/dp/release2_e2e
+### Install URL (DP E2E): 
+https://smiskol.com/fork/dp/release2_e2e
 <br>
 
 
@@ -94,19 +109,27 @@ To install the fork and branch, you will need to type the installer URL + Fork N
 
 ### Custom Fork only:
 
-Shane's fork: https://smiskol.com/fork/sshane
+Shane's fork custom URL example: 
+https://smiskol.com/fork/sshane
 
-Dragon Pilot: https://smiskol.com/fork/dp
-
+Dragon Pilot custom URL example: 
+https://smiskol.com/fork/dp
+<br>
 ### Custom fork + Branch:
 
-Shane's Fork: https://smiskol.com/fork/sshane/SA-master-e2e-long
+Shane's Fork custom URL example: 
 
-Sunny Test-C3 branch: https://smiskol.com/fork/sunnyhaibin/test-c3
+https://smiskol.com/fork/sshane/SA-master-e2e-long
+
+Sunny Test-C3 branch custom URL example: 
+
+https://smiskol.com/fork/sunnyhaibin/test-c3
 
 The custom fork is 'sunnyhaibin' and the custom branch is 'test-c3'
 
-Dragon Pilot E2E: https://smiskol.com/fork/dp/release2_e2e
+Dragon Pilot E2E custom URL example:
+ 
+https://smiskol.com/fork/dp/release2_e2e
 
 This is Dragon Pilots 'E2E' fork, their latest stable fork (That doesn't include E2E is going to be a higher release number. Keep that in mind.)
 
